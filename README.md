@@ -1,4 +1,4 @@
-# Nothing
+# zipwin
 GDSC EWHA Front-End Toy Project Study
 
 ## 출결표
